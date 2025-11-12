@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.000721">
+    <testsuite name="GreetingTest" file="/opt/lampp/htdocs/GitHub_Test/tests/GreetingTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.000721">
+      <testcase name="testSayHello" file="/opt/lampp/htdocs/GitHub_Test/tests/GreetingTest.php" line="8" class="GreetingTest" classname="GreetingTest" assertions="1" time="0.000721"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

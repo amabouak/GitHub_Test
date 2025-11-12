@@ -1,0 +1,20 @@
+name: PHP CI/CD Pipeline
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - run: composer install
+      - run: vendor/bin/phpunit --coverage-clover=coverage.xml --log-junit=report.xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phpunit-reports
+          path: |
+            coverage.xml
+            report.xml

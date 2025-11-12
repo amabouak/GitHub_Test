@@ -1,0 +1,23 @@
+{
+    "name": "amabouakhamis/tp4",
+    "autoload": {
+        "psr-4": {
+            "Amabouakhamis\\Tp4\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Amabouakhamis\\Tp4\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "xomiscid",
+            "email": "xomiscid@gmail.com"
+        }
+    ],
+    "require": {},
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    }
+}

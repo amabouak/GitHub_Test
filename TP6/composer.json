@@ -1,0 +1,23 @@
+{
+    "name": "githubtest/tp6",
+    "description": "TP6 - Linting et qualité de code",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "phpstan/phpstan": "^1.10",
+        "laravel/pint": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GitHubTest\\TP6\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GitHubTest\\TP6\\": "tests/"
+        }
+    }
+}

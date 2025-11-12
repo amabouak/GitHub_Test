@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="2" assertions="2" errors="0" failures="0" skipped="0" time="0.005284">
+    <testsuite name="GitHubTest\TP4\CalculatorTest" file="/opt/lampp/htdocs/GitHub_Test/TP4/tests/CalculatorTest.php" tests="2" assertions="2" errors="0" failures="0" skipped="0" time="0.005284">
+      <testcase name="testAdd" file="/opt/lampp/htdocs/GitHub_Test/TP4/tests/CalculatorTest.php" line="9" class="GitHubTest\TP4\CalculatorTest" classname="GitHubTest.TP4.CalculatorTest" assertions="1" time="0.004878"/>
+      <testcase name="testSubtract" file="/opt/lampp/htdocs/GitHub_Test/TP4/tests/CalculatorTest.php" line="15" class="GitHubTest\TP4\CalculatorTest" classname="GitHubTest.TP4.CalculatorTest" assertions="1" time="0.000407"/>
+    </testsuite>
+  </testsuite>
+</testsuites>
