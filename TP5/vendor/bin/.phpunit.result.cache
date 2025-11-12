@@ -1,1 +1,1 @@
-{"version":2,"defects":[],"times":{"Tests\\Feature\\CalculatorTest::test_addition":0.011,"Tests\\Feature\\CalculatorTest::test_multiplication":0}}
+{"version":2,"defects":[],"times":{"Tests\\Feature\\CalculatorTest::test_addition":0.004,"Tests\\Feature\\CalculatorTest::test_multiplication":0}}

@@ -1,1 +1,1 @@
-{"version":2,"defects":{"GitHubTest\\TP7\\DatabaseServiceTest::testGetConnectionString":8},"times":{"GitHubTest\\TP7\\DatabaseServiceTest::testGetConnectionString":0.015,"GitHubTest\\TP7\\DatabaseServiceTest::testGetCredentials":0.001}}
+{"version":2,"defects":{"GitHubTest\\TP7\\DatabaseServiceTest::testGetConnectionString":8},"times":{"GitHubTest\\TP7\\DatabaseServiceTest::testGetConnectionString":0.003,"GitHubTest\\TP7\\DatabaseServiceTest::testGetCredentials":0}}

@@ -1,1 +1,1 @@
-{"version":2,"defects":[],"times":{"GitHubTest\\TP6\\UserServiceTest::testGetUserName":0.014,"GitHubTest\\TP6\\UserServiceTest::testIsValidEmail":0.005}}
+{"version":2,"defects":[],"times":{"GitHubTest\\TP6\\UserServiceTest::testGetUserName":0.003,"GitHubTest\\TP6\\UserServiceTest::testIsValidEmail":0.001}}
